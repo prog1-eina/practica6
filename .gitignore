@@ -48,5 +48,5 @@ test-results.xml
 # Data
 data/test-10
 data/test-200
-data/ave
-data/cercanias
+data/ave/*.txt
+data/cercanias/*.txt
